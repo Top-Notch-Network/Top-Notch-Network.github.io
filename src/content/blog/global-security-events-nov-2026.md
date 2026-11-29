@@ -1,5 +1,5 @@
 ---
-title: "From SAP to the Cyber Front Lines: The Security Events Leaders Should Know This Week"
+title: "Exploited Flaws and War-Linked Hacks: What Leaders Need to Know"
 date: 2026-11-29
 summary: "A busy stretch for security: an SAP flaw confirmed as exploited, newer attacks on Drupal and WordPress sites, and known or suspected war-linked hacking aimed at ships, supermarkets, and utilities. Here's what happened and calm, practical steps for leaders and IT teams."
 tags: ["Security", "Governance", "Leadership"]
@@ -7,7 +7,7 @@ cover: ./images/tnn-global-hero.png
 coverAlt: "Black graphic with bold white text reading Patch fast. Disconnect the rest. Verify first., with the word Verify in crimson"
 draft: false
 author: "Top-Notch Network"
-seoTitle: "SAP, Drupal, WP Rocket & War-Linked Hacks: Security Events to Know"
+seoTitle: "Exploited Flaws and War-Linked Hacks: What Leaders Need to Know"
 seoDescription: "An exploited SAP flaw, new Drupal and WP Rocket attacks, and suspected war-linked hacks on ships and utilities. What happened and practical steps for leaders."
 ---
 
